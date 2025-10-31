@@ -1,0 +1,413 @@
+/* === Глобальные стили === */
+html, body {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0;
+    overflow-x: hidden;
+    font-family: "Nekst", sans-serif;
+    background-color: #2a2b2e;
+    position: relative;
+    color: #c4daff;
+}
+
+/* Секции */
+section {
+    position: relative;
+    width: 1440px;
+    min-height: 865px;
+    margin: 0 auto;
+}
+
+/* === Экран 1 — Hero === */
+.hero-bg {
+    position: absolute;
+    top: 2px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1440px;
+    height: 793px;
+    display: block;
+}
+
+.hero-text {
+    position: absolute;
+    top: 60px;
+    left: 560px;
+    width: 320px;
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 38px;
+    letter-spacing: 1.8px;
+    text-align: center;
+    text-transform: lowercase;
+    color: #c4daff;
+    margin: 0;
+    font-feature-settings: "ss03" on;
+}
+
+.hero-subtext {
+    position: absolute;
+    top: 215px;
+    left: 609px;
+    width: 223px;
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 38px;
+    letter-spacing: 1.8px;
+    text-align: center;
+    text-transform: lowercase;
+    margin: 0;
+    font-feature-settings: "ss03" on;
+}
+
+.hero-logo {
+    position: absolute;
+    top: 276px;
+    left: 360px;
+    width: 717px;
+    height: 331px;
+    display: block;
+}
+
+.hero-tagline {
+    position: absolute;
+    top: 654px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-weight: 500;
+    font-size: 37.4px;
+    letter-spacing: 6px;
+    text-align: center;
+    text-transform: lowercase;
+    color: #577bff;
+    margin: 0;
+    font-feature-settings: "ss03" on;
+    white-space: nowrap;
+}
+
+.hero-decor {
+    position: absolute;
+    top: -257px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1370px;
+    height: 1014px;
+    display: block;
+}
+
+/* === Экран 2 — Начертания === */
+.screen-2 {
+    position: relative;
+    min-height: 820px;
+}
+
+.s2-lines {
+    position: absolute;
+    top: 83px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1231px;
+    height: 713px;
+    display: block;
+}
+
+.screen-2-title {
+    position: absolute;
+    top: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-weight: 900;
+    font-size: 85px;
+    letter-spacing: 3.4px;
+    text-align: center;
+    text-transform: lowercase;
+    color: #577bff;
+    margin: 0;
+    font-feature-settings: "ss03" on;
+}
+
+.glif-title {
+    position: absolute;
+    bottom: 315px;
+    left: 630px;
+    font-weight: 900;
+    font-size: 85px;
+    letter-spacing: 3.4px;
+    text-align: center;
+    text-transform: lowercase;
+    color: #577bff;
+    margin: 0;
+    font-feature-settings: "ss03" on;
+}
+
+/* Список начертаний */
+.weight-list {
+    width: 50%;
+    position: absolute;
+    top: 234px;
+    left: 291px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.weight-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 24px;
+    letter-spacing: 1.2px;
+    margin: 0;
+}
+
+.weight-item .line {
+    flex-grow: 1;
+    height: 1px;
+    background-color: #577bff;
+    margin: 0 10px;
+}
+
+.weight-item span:last-child {
+    white-space: nowrap;
+    text-align: right;
+    color: #577bff;
+}
+
+.thin {
+    font-weight: 100;
+}
+
+.light {
+    font-weight: 300;
+}
+
+.regular {
+    font-weight: 400;
+}
+
+.medium {
+    font-weight: 500;
+}
+
+.semibold {
+    font-weight: 600;
+}
+
+.bold {
+    font-weight: 700;
+}
+
+.black {
+    font-weight: 900;
+}
+
+.blackhole-text {
+    display: block;
+    margin: 180px auto 0;
+}
+
+/* === Экран 3 — Глифы === */
+.screen-3 img {
+    display: block;
+    margin: 0;
+}
+
+/* === Остальные экраны — базовая заготовка === */
+.screen-4, .screen-5, .screen-6, .screen-7, .screen-8 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 600px;
+    text-align: center;
+    color: #c4daff;
+}
+
+.screen-4 {
+    height: 1800px;
+    margin-top: 100px;
+    background: url("../images/pan-backgr.svg") no-repeat top;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-direction: column;
+}
+
+.pangram-title {
+    position: absolute;
+    left: 33%;
+    top: -60px;
+    font-weight: 900;
+    font-size: 85px;
+    letter-spacing: 3.4px;
+    text-align: center;
+    text-transform: lowercase;
+    color: #577bff;
+    margin: 0;
+    font-feature-settings: "ss03" on;
+}
+
+.pangram-container {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 200px;
+    margin-left: 300px;
+    margin-right: auto;
+    gap: 25px;
+}
+
+.pangram-row {
+    width: 100%;
+    font-family: "Nekst", sans-serif;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: flex-start;
+    line-height: 0.2;
+}
+
+.solid2 {
+    color: #C4DAFF;
+    font-family: Nekst;
+    font-size: 42.943px;
+    font-style: normal;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.thin2 {
+    color: #C4DAFF;
+    font-family: Nekst;
+    font-size: 42.943px;
+    font-style: normal;
+    font-weight: 100;
+    text-transform: uppercase;
+}
+
+.regular2 {
+    color: #C4DAFF;
+    font-family: Nekst;
+    font-size: 42.943px;
+    font-style: normal;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.medium2 {
+    color: #C4DAFF;
+    font-family: Nekst;
+    font-size: 42.943px;
+    font-style: normal;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.bold2 {
+    color: #C4DAFF;
+
+    font-family: Nekst;
+    font-size: 42.943px;
+    font-style: normal;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.black2 {
+    color: #C4DAFF;
+    font-family: Nekst;
+    font-size: 42.943px;
+    font-style: normal;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.pangram-row span {
+    font-size: 20px;
+    color: #577bff;
+}
+
+.styles-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    bottom: 0;
+    gap: 45px;
+    margin-left: 10%;
+}
+
+.styles-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.border-img {
+    position: absolute;
+    top: 85px;
+}
+
+.details-grid {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+
+.screen-6 {
+    margin: 80px 0 0;
+    height: 930px;
+}
+
+.screen-7 {
+    margin-top: 85px;
+    height: 2200px;
+    background: url("../images/footer.svg") no-repeat center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 60px;
+}
+
+
+.rotated {
+    transform: rotate(90deg);
+    overflow: hidden;
+    color: #C4DAFF;
+    text-align: center;
+    font-feature-settings: 'ss03' on;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-family: Nekst;
+    font-size: 94.4px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-transform: lowercase;
+}
+.rotated p{
+    text-align: left;
+}
+
+.border-img2{
+    position: absolute;
+    top: -120px;
+}
+
+.lang-title {
+    position: absolute;
+    left: 41%;
+    top: -170px;
+    font-weight: 900;
+    font-size: 85px;
+    letter-spacing: 3.4px;
+    text-align: center;
+    text-transform: lowercase;
+    color: #577bff;
+    margin: 0;
+    font-feature-settings: "ss03" on;
+}
